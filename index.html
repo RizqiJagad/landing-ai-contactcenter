@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI dan Implementasi AI di Industri Contact Center</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#">ContactAI</a>
+
+      <nav class="nav" id="main-nav">
+        <ul>
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#fitur">Fitur</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero" role="region" aria-label="Pengenalan">
+      <div class="container">
+        <h1>AI dan Implementasi AI di Industri Contact Center</h1>
+        <p class="lead">
+          Pelajari bagaimana AI dapat meningkatkan efisiensi dan kualitas layanan di industri contact center.
+        </p>
+        <a class="btn-primary" href="#fitur" id="cta">Pelajari Lebih Lanjut</a>
+      </div>
+    </section>
+
+    <!-- FITUR / KEUNGGULAN -->
+    <section class="features container" id="fitur" role="region" aria-label="Contoh implementasi AI">
+      <article class="feature">
+        <div class="icon" aria-hidden="true">
+          <!-- Chatbot SVG -->
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="3" width="20" height="14" rx="2" fill="currentColor" opacity="0.12"/>
+            <path d="M8 14v2a1 1 0 0 0 1 1h6l3 2v-5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="9" cy="9" r="1" fill="currentColor"/>
+            <circle cx="15" cy="9" r="1" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="feature-body">
+          <h3>Chatbot untuk layanan pelanggan</h3>
+          <p>Chatbot cerdas memberikan respons otomatis pada pertanyaan umum, 24/7 — mengurangi waktu tunggu dan beban agen.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="icon" aria-hidden="true">
+          <!-- Analitik SVG -->
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 17h3v-7H3v7zM10 17h3v-11h-3v11zM17 17h3v-4h-3v4z" fill="currentColor" opacity="0.12"/>
+            <path d="M3 17h3v-7H3v7zM10 17h3v-11h-3v11zM17 17h3v-4h-3v4z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="feature-body">
+          <h3>Analitik prediktif</h3>
+          <p>AI menganalisis data historis pelanggan untuk memprediksi kebutuhan, meningkatkan routing dan personalisasi layanan.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="icon" aria-hidden="true">
+          <!-- Agent Assist SVG -->
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="3" fill="currentColor" opacity="0.12"/>
+            <path d="M4 20c0-3.3137 3.5817-6 8-6s8 2.6863 8 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 18v2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="feature-body">
+          <h3>Peningkatan produktivitas agen</h3>
+          <p>Assistant AI memberikan skrip, ringkasan percakapan, dan rekomendasi jawaban untuk mempercepat penanganan.</p>
+        </div>
+      </article>
+
+      <div class="cta-row">
+        <a class="btn-secondary" href="#kontak">Hubungi Kami</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="kontak" role="contentinfo" aria-label="Kontak dan informasi">
+    <div class="container footer-grid">
+      <div>
+        <h4>Informasi Kontak</h4>
+        <p>taqiyrizqijagad@gmail.com.com<br>+62 812-3456-7890</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#fitur">Fitur</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> ContactAI — Semua hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
