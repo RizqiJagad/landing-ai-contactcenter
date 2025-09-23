@@ -33,5 +33,5 @@ Dibangun dengan teknologi **HTML, CSS, dan JavaScript**, dengan fokus pada desai
    cd landing-ai-contactcenter
     ```
 ## 📸 Tampilan Screenshot
-![Screenshot Landing Page](./screenshot1.png)
-![Screenshot Landing Page](./screenshot2.png)
+![Screenshot Landing Page](./Screenshot1.png)
+![Screenshot Landing Page](./Screenshot2.png)
