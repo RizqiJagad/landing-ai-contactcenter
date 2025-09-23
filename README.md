@@ -32,3 +32,6 @@ Dibangun dengan teknologi **HTML, CSS, dan JavaScript**, dengan fokus pada desai
    git clone https://github.com/username/landing-ai-contactcenter.git
    cd landing-ai-contactcenter
     ```
+## 📸 Tampilan Screenshot
+![Screenshot Landing Page](./screenshot1.png)
+![Screenshot Landing Page](./screenshot2.png)
